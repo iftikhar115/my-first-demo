@@ -1,2 +1,3 @@
 # my-first-demo
-rizvi khan 
+my first demo
+author:iftikhar hussain rizvi
